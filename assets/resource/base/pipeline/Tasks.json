@@ -3011,13 +3011,13 @@
             "param": {
                 "begin": [
                     188,
-                    155,
+                    100,
                     1,
                     1
                 ],
                 "end": [
                     188,
-                    720,
+                    600,
                     1,
                     1
                 ],
@@ -3044,7 +3044,7 @@
             "param": {
                 "begin": [
                     188,
-                    675,
+                    600,
                     1,
                     1
                 ],
@@ -4742,7 +4742,7 @@
             // from parent
             "_S103FromOngoingMission",
             // adjust position
-            "_CrisisMissionHead",
+            "_CrisisMissionTail",
             // to parent
             "_NavigateOngoingMission"
         ]
